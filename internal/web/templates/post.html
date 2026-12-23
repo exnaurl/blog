@@ -1,0 +1,7 @@
+{{define "post"}}{{template "head" .}}
+<article>
+    <h1>{{.Post.Title}}</h1>
+    <p class="meta">{{.Post.UpdatedAtCST}}</p>
+    {{.Body}}
+</article>
+{{template "foot" .}}{{end}}

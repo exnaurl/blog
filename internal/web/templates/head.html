@@ -1,0 +1,20 @@
+{{define "head"}}
+<!doctype html>
+    <html lang="zh-CN">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{{if .Title}}{{.Title}} · {{end}}exnaurl's blog</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+<body>
+<header>
+  <a href="/"><strong>exnaurl's blog</strong></a>
+  <nav>
+    {{if .User}}<span>{{.User.Username}}</span>
+    <form method="post" action="/logout"><button type="submit">退出</button></form>
+    {{else}}<a href="/login">登录</a>{{end}}
+  </nav>
+</header>
+<main>
+{{end}}

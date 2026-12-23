@@ -1,0 +1,6 @@
+{{define "index"}}{{template "head" .}}
+<h1>文章</h1>
+{{if .Posts}}<ul class="posts">
+{{range .Posts}}<li><a href="/p/{{.Slug}}">{{.Title}}</a><span class="meta">{{.UpdatedDateCST}}</span></li>
+{{end}}</ul>{{else}}<p class="meta">还没有文章。</p>{{end}}
+{{template "foot" .}}{{end}}
