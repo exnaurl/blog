@@ -37,7 +37,7 @@ spec:
     spec:
       containers:
         - name: blog
-          image: crpi-iqz2aciukss6gubi.cn-hangzhou.personal.cr.aliyuncs.com/exnaurl/blog:sha-34235218
+          image: crpi-iqz2aciukss6gubi.cn-hangzhou.personal.cr.aliyuncs.com/exnaurl/blog:sha-40713ed3
           imagePullPolicy: IfNotPresent
           ports:
             - name: web
