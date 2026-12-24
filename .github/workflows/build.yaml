@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 env:
-  REGISTRY: registry.cn-hangzhou.aliyuncs.com
+  REGISTRY: crpi-iqz2aciukss6gubi.cn-hangzhou.personal.cr.aliyuncs.com
   IMAGE_NAMESPACE: exnaurl
   IMAGE_NAME: blog
 
